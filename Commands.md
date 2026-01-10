@@ -45,3 +45,6 @@ Options
 |`--destination`|`-d`|Specify the destination path in the Azul sync directory. Use dot or slash notation.|
 |`--destructive`||Wipe destination children before pushing new files.|
 |`--no-place-config`||Do not read push mappings from the place ModuleScript.|
+
+> [!TIP]
+> You can set up push mappings in the per-place daemon configuration to avoid specifying source/destination each time. See [Per-place Daemon Configuration](https://github.com/Ransomwave/azul/wiki/Advanced-Azul-usage#per-place-daemon-configuration) for more details.
