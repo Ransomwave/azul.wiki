@@ -1,4 +1,4 @@
-The easiest way to get started is by following the [Quick Start guide](https://github.com/Ransomwave/azul?tab=readme-ov-file#quick-start).
+The easiest way to install Azul is by following the [Quick Start guide](https://github.com/Ransomwave/azul?tab=readme-ov-file#quick-start).
 
 ## Updating
 
