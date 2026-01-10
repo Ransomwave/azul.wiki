@@ -1,0 +1,5 @@
+- ### [Home](https://github.com/Ransomwave/azul/wiki)
+- ### [Installation](https://github.com/Ransomwave/azul/wiki/Installation)
+- ### [Getting started](https://github.com/Ransomwave/azul/wiki/Getting-started)
+- ### [Commands](https://github.com/Ransomwave/azul/wiki/Commands)
+- ### [Sync details](https://github.com/Ransomwave/azul/wiki/Sync-details)
