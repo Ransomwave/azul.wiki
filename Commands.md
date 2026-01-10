@@ -1,7 +1,7 @@
 Learn about the various CLI commands available in Azul.
 
-> * "`<` `>`" indicates required arguments.
-> * "`[` `]`" indicates optional arguments.
+> - "`<` `>`" indicates required arguments.
+> - "`[` `]`" indicates optional arguments.
 
 ## `azul`
 
@@ -24,11 +24,19 @@ Options
 
 Builds the Azul project in the current directory.
 
-> _No options for now, will have options for Rojo project compatibility._
+```
+azul build
+```
+
+_No options for now, will have options for Rojo project compatibility._
 
 ## `azul push`
 
 Pushes files from a source folder to a destination in the Azul sync directory.
+
+```
+azul push [options]
+```
 
 Options
 |Option|Short|Description|
