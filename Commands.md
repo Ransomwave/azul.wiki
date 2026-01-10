@@ -1,0 +1,32 @@
+Learn about the various CLI commands available in Azul.
+
+## `azul`
+
+The main command for interacting with Azul. Running `azul` without any arguments will simply start the Daemon.
+
+Options
+|Option|Short|Description|
+|-----|----|-----------|
+|`--help`|`-h`|Show help information for the `azul` command.|
+|`--version`||Displays your Azul version.|
+|`--sync-dir=<path>`||Specify the directory to sync files to.|
+|`--port=<number>`||Specify the port number for the Daemon to listen on.|
+|`--debug`||Enable debug mode for more verbose output.|
+
+## `azul build`
+
+Builds the Azul project in the current directory.
+
+> _No options for now, will have options for Rojo project compatibility._
+
+## `azul push`
+
+Pushes files from a source folder to a destination in the Azul sync directory.
+
+Options
+|Option|Short|Description|
+|-----|----|-----------|
+|`-s, --source`|`-s`|Specify the source folder to push files from.|
+|`-d, --destination`|`-d`|Specify the destination path in the Azul sync directory. Use dot or slash notation.|
+|`--destructive`||Wipe destination children before pushing new files.|
+|`--no-place-config`||Do not read push mappings from the place ModuleScript.|
