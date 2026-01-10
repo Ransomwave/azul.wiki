@@ -4,5 +4,5 @@
 - ### [Commands](https://github.com/Ransomwave/azul/wiki/Commands)
 - ### [Sync details](https://github.com/Ransomwave/azul/wiki/Sync-details)
 - ### [Advanced Azul usage](https://github.com/Ransomwave/azul/wiki/Advanced-Azul-usage)
-  - #### [Per-place Daemon Configuration](https://github.com/Ransomwave/azul/wiki/Advanced-Azul-usage#per-place-daemon-configuration)
-  - #### [Package Managers](https://github.com/Ransomwave/azul/wiki/Advanced-Azul-usage#package-management)
+  - [Per-place Daemon Configuration](https://github.com/Ransomwave/azul/wiki/Advanced-Azul-usage#per-place-daemon-configuration)
+  - [Package Managers](https://github.com/Ransomwave/azul/wiki/Advanced-Azul-usage#package-management)
