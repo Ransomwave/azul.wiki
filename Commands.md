@@ -1,8 +1,15 @@
 Learn about the various CLI commands available in Azul.
 
+> * "`<` `>`" indicates required arguments.
+> * "`[` `]`" indicates optional arguments.
+
 ## `azul`
 
 The main command for interacting with Azul. Running `azul` without any arguments will simply start the Daemon.
+
+```
+azul [command] [options]
+```
 
 Options
 |Option|Short|Description|
