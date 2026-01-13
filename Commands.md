@@ -42,7 +42,7 @@ Options
 |Option|Short|Description|
 |-----|----|-----------|
 |`--source`|`-s`|Specify the source folder to push files from.|
-|`--destination`|`-d`|Specify the destination path in the Azul sync directory. Use dot or slash notation.|
+|`--destination`|`-d`|Specify the destination path in Studio. Use dot or slash notation.|
 |`--destructive`||Wipe destination children before pushing new files.|
 |`--no-place-config`||Do not read push mappings from the place ModuleScript.|
 
