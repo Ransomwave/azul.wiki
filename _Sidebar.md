@@ -3,4 +3,5 @@
 - ### [⭐ Getting started](https://github.com/Ransomwave/azul/wiki/Getting-started)
 - ### [📦 Commands](https://github.com/Ransomwave/azul/wiki/Commands)
 - ### [🔃 Sync details](https://github.com/Ransomwave/azul/wiki/Sync-details)
+- ### [⚙️ Configuration](https://github.com/Ransomwave/azul/wiki/Configuration)
 - ### [🌟 Advanced Azul usage](https://github.com/Ransomwave/azul/wiki/Advanced-Azul-usage)
