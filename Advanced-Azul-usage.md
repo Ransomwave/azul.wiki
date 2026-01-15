@@ -11,6 +11,7 @@ To set up per-place daemon configuration, create a ModuleScript in `ServerStorag
 | `port`                   | `number`                  | The TCP port the daemon should listen on. Defaults to `8080`.                                                                                                                        |
 | `debugMode`              | `boolean`                 | If set to `true`, the daemon will emit extra debug logs during the Studio plugin/daemon handshake.                                                                                   |
 | `deleteOrphansOnConnect` | `boolean`                 | If set to `true`, the daemon will delete files in the sync directory that are not mapped to any instances when it connects. This helps keep the local mirror clean between sessions. |
+| `rojoMode`               | `boolean`                 | If set to `true`, enables Rojo compatibility mode for push operations.                                                                                                               |
 | `pushMappings`           | `table` of configurations | Pre-specify how folders in your filesystem will be synced back into Roblox. **Lets you push using just `azul push`, instead of manually specifying paths each time.**                |
 
 ```lua
