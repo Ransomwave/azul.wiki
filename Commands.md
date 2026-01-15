@@ -28,7 +28,10 @@ Builds the Azul project in the current directory.
 azul build
 ```
 
-_No options for now, will have options for Rojo project compatibility._
+| Option                | Short | Description                                                         |
+| --------------------- | ----- | ------------------------------------------------------------------- |
+| `--rojo`              |       | Use the Rojo project compatibility mode.                            |
+| `--rojo-project=FILE` |       | Override the Rojo project file (default is `default.project.json`). |
 
 ## `azul push`
 
@@ -42,9 +45,11 @@ Options
 |Option|Short|Description|
 |-----|----|-----------|
 |`--source`|`-s`|Specify the source folder to push files from.|
-|`--destination`|`-d`|Specify the destination path in Studio. Use dot or slash notation.|
+|`--destination`|`-d`|Specify the destination path in the Azul sync directory. Use dot or slash notation.|
 |`--destructive`||Wipe destination children before pushing new files.|
 |`--no-place-config`||Do not read push mappings from the place ModuleScript.|
+|`--rojo`||Use the Rojo project compatibility mode.|
+|`--rojo-project=FILE`||Override the Rojo project file (default is `default.project.json`).|
 
 > [!TIP]
-> You can set up push mappings in the per-place daemon configuration to avoid specifying source/destination each time. See [Per-place Daemon Configuration](https://github.com/Ransomwave/azul/wiki/Advanced-Azul-usage#per-place-daemon-configuration) for more details.
+> You can set up push mappings in the per-place daemon configuration to avoid specifying source/destination each time. See [Per-place Daemon Configuration](advanced-usage.md#per-place-daemon-configuration) for more details.
