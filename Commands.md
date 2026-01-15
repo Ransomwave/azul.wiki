@@ -19,13 +19,16 @@ Options
 |`--sync-dir=<path>`||Specify the directory to sync files to.|
 |`--port=<number>`||Specify the port number for the Daemon to listen on.|
 |`--debug`||Enable debug mode for more verbose output.|
+|`--no-warn`||Disable warning prompts for dangerous operations (like running in /sync or using build).|
+
+These options also work in combination with other `azul` subcommands and options (except `--help`).
 
 ## `azul build`
 
 Builds the Azul project in the current directory.
 
 ```
-azul build
+azul build [options]
 ```
 
 | Option                | Short | Description                                                         |
