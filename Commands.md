@@ -55,4 +55,4 @@ Options
 |`--rojo-project=FILE`||Override the Rojo project file (default is `default.project.json`).|
 
 > [!TIP]
-> You can set up push mappings in the per-place daemon configuration to avoid specifying source/destination each time. See [Per-place Daemon Configuration](advanced-usage.md#per-place-daemon-configuration) for more details.
+> You can set up push mappings in the per-place daemon configuration to avoid specifying source/destination each time. See [Per-place Daemon Configuration](https://github.com/Ransomwave/azul/wiki/Advanced-Azul-usage) for more details.
