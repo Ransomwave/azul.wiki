@@ -11,7 +11,7 @@ The main command for interacting with Azul. Running `azul` without any arguments
 azul [command] [options]
 ```
 
-Options
+Options:
 |Option|Short|Description|
 |-----|----|-----------|
 |`--help`|`-h`|Show help information for the `azul` command.|
@@ -31,6 +31,7 @@ Builds the Azul project in the current directory.
 azul build [options]
 ```
 
+Options:
 | Option                | Short | Description                                                         |
 | --------------------- | ----- | ------------------------------------------------------------------- |
 | `--rojo`              |       | Use the Rojo project compatibility mode.                            |
@@ -44,7 +45,7 @@ Pushes files from a source folder to a destination in the Azul sync directory.
 azul push [options]
 ```
 
-Options
+Options:
 |Option|Short|Description|
 |-----|----|-----------|
 |`--source`|`-s`|Specify the source folder to push files from.|
