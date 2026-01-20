@@ -21,7 +21,7 @@ Options
 |`--debug`||Enable debug mode for more verbose output.|
 |`--no-warn`||Disable warning prompts for dangerous operations (like running in /sync or using build).|
 
-You can combine this options with other `azul` subcommands and options. (Except for `--help` and `--version`.)
+You can combine any of these options with other `azul` subcommands and options. (Except for `--help` and `--version`.)
 
 ## `azul build`
 
