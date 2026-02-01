@@ -1,10 +1,10 @@
-The easiest way to install Azul is by following the [Quick Start guide](https://github.com/Ransomwave/azul?tab=readme-ov-file#quick-start).
+The easiest way to install Azul is by following the [Quick Start guide](https://github.com/Ransomwave/azul#quick-start).
 
 ## Updating
 
 ### Daemon
 
-To update the Azul Daemon, it's as easy as following the Quick Start guide again!
+To update the Azul Daemon, it's as easy as following the [Quick Start guide](https://github.com/Ransomwave/azul#quick-start) again!
 
 ### Plugin
 
