@@ -4,11 +4,19 @@ It allows you to use professional-grade tools like Visual Studio Code in Roblox 
 
 ## Why Azul?
 
-Because Azul takes no time to set up, it's compatible with any project (both old and new) & it works with existing tools.
+Because Azul takes no time to set up, it's compatible with any project (old and new) & it works with existing tools and projects.
 
-### Key Differences from Rojo
+## Coming from Rojo?
+
+### Key differences between Azul and Rojo:
 
 - **Two-Way Sync**: Script changes in either Roblox Studio or your local files are reflected in the other.
 - **Workflow**: The instance hierarchy is defined in Roblox Studio. You organize your scripts and assets directly in Studio, and Azul will sync them to your local filesystem.
-- **Project Configuration**: Azul works directly out-of-the-box without needing a project configuration file, but can be customized in-Studio using [Per-place Daemon Settings](https://github.com/Ransomwave/azul/wiki/Advanced-Azul-usage#per-place-daemon-configuration).
-- **Conventions**: Azul keeps [mostly similar conventions](https://github.com/Ransomwave/azul/wiki/Sync-details#script-types) to Rojo, but with some differences. For example, Azul deals away with the `.init.lua` paradigm and instead uses folder structures that directly map to Roblox instances.
+- **Project Configuration**: Azul works directly out-of-the-box without needing a project configuration file, but it can be customized in Studio using [Per-place Daemon Settings](https://github.com/Ransomwave/azul/wiki/Advanced-Azul-usage#per-place-daemon-configuration).
+  - Azul deals away with `.project.json` files by syncing based on the instance hierarchy in Roblox Studio. Azul doesn't map to arbitrary folders
+- **Conventions**: Azul keeps [similar conventions](https://github.com/Ransomwave/azul/wiki/Sync-details#script-types) to Rojo, but with some differences.
+  - Azul does not use the `init.luau` convention. Instead, it keeps script names intact and uses Folders to mimic nested Scripts.
+  - While disabled by default, Azul can be configured to use the `*.module.luau` suffix for ModuleScripts.
+  - Azul uses a modified standard of the `sourcemap.json` that uses a `guid` field to uniquely identify instances.
+  - By default, Azul syncs to a `./sync` folder.
+  - _More info on conventions in the [Sync Details](https://github.com/Ransomwave/azul/wiki/Sync-details) section._
