@@ -2,7 +2,7 @@ Learn how Azul structures your project & how to manage it.
 
 ## Creating a New Project
 
-The concept of a "project" is a bit symbolic in Azul. Since the source of truth is Studio, your project is essentially any place in Studio where you want to sync files from/to. Azul-specific settings also live within each Studio place.
+The concept of a "project" is a bit symbolic in Azul. Since the source of truth is Studio, your project is essentially any place in Studio where you want to sync files from/to.
 
 To start a new sync session with Azul:
 

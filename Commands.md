@@ -32,10 +32,10 @@ azul build [options]
 ```
 
 Options:
-| Option                | Short | Description                                                         |
+| Option | Short | Description |
 | --------------------- | ----- | ------------------------------------------------------------------- |
-| `--rojo`              |       | Use the Rojo project compatibility mode.                            |
-| `--rojo-project=FILE` |       | Override the Rojo project file (default is `default.project.json`). |
+| `--rojo` | | Use the Rojo project compatibility mode. |
+| `--rojo-project=FILE` | | Override the Rojo project file (default is `default.project.json`). |
 
 ## `azul push`
 
@@ -57,3 +57,16 @@ Options:
 
 > [!TIP]
 > You can set up push mappings in the per-place daemon configuration to avoid specifying source/destination each time. See [Per-place Daemon Configuration](https://github.com/Ransomwave/azul/wiki/Advanced-Azul-usage) for more details.
+
+## `azul config`
+
+Opens the Azul config file in your default editor.
+
+```
+azul config [options]
+```
+
+Options:
+|Option|Short|Description|
+|-----|----|-----------|
+|`--path`||Displays the location of the config file.
