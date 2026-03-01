@@ -4,10 +4,11 @@ The easiest way to install Azul is by following the <a href="https://github.com/
 
 ### Daemon
 
-To update the Azul Daemon, it's as easy as following the <a href="https://github.com/Ransomwave/azul#quick-start" target="_blank">Quick Start guide</a> again!
+To update the Azul Daemon, use Node to upgrade to the latest version:
 
-> [!WARNING]
-> You must **re-download the repository** to get the latest version of the Daemon! Just re-running your local installer will NOT put you on the newest version.
+```ps1
+npm install -g azul@latest
+```
 
 ### Plugin
 

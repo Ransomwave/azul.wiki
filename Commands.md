@@ -34,6 +34,7 @@ azul build [options]
 Options:
 | Option | Short | Description |
 | --------------------- | ----- | ------------------------------------------------------------------- |
+|`--from-sourcemap`||Use the sourcemap to determine instance types and properties.|
 | `--rojo` | | Use the Rojo project compatibility mode. |
 | `--rojo-project=FILE` | | Override the Rojo project file (default is `default.project.json`). |
 
@@ -50,6 +51,7 @@ Options:
 |-----|----|-----------|
 |`--source`|`-s`|Specify the source folder to push files from.|
 |`--destination`|`-d`|Specify the destination path in the Azul sync directory. Use dot or slash notation.|
+|`--from-sourcemap`||Use the sourcemap to determine instance types and properties.|
 |`--destructive`||Wipe destination children before pushing new files.|
 |`--no-place-config`||Do not read push mappings from the place ModuleScript.|
 |`--rojo`||Use the Rojo project compatibility mode.|
@@ -57,6 +59,27 @@ Options:
 
 > [!TIP]
 > You can set up push mappings in the per-place daemon configuration to avoid specifying source/destination each time. See [Per-place Daemon Configuration](https://github.com/Ransomwave/azul/wiki/Advanced-Azul-usage) for more details.
+
+## `azul pack`
+
+Serialize Studio instance properties into sourcemap.json for hermetic builds.
+
+```
+azul pack [options]
+```
+
+Options:
+|Option|Short|Description|
+|-----|----|-----------|
+|`--output`|`-o`|Sourcemap path to write (default: `sourcemapPath` set in config)|
+|`--scripts-only`||Serialize only scripts and their descendants|
+
+> [!WARNING]
+> Not all property types can be properly serialized by Azul due to certain Roblox API limitations.
+>
+> These include: Terrain, Unions (CSG Parts), `MeshPart.MeshId`.
+>
+> It is heavily recommended to keep a `.rbxl` backup of your project alongside the sourcemap when using Azul's build system, especially if your project relies on any of the above features.
 
 ## `azul config`
 
