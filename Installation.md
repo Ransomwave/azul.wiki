@@ -7,7 +7,7 @@ The easiest way to install Azul is by following the <a href="https://github.com/
 To update the Azul Daemon, use Node to upgrade to the latest version:
 
 ```ps1
-npm install -g azul@latest
+npm update -g azul-sync
 ```
 
 ### Plugin
